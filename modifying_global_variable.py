@@ -1,0 +1,10 @@
+enemies = 1
+def increase_enemies():
+
+    print(f"Enemies inside function: {enemies}")
+    return enemies + 1
+
+increase_enemies()
+print(f"Enemies outside function: {enemies}")
+
+# don't call both local and global variables with the same name
